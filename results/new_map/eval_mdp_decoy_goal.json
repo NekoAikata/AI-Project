@@ -1,0 +1,813 @@
+{
+  "episodes": 100,
+  "maps": [
+    "decoy_goal"
+  ],
+  "slip_probability": 0.2,
+  "success_rate": 1.0,
+  "mean_reward": 11.098,
+  "mean_steps": 32.07,
+  "mean_steps_successful": 32.07,
+  "results": [
+    {
+      "map": "decoy_goal",
+      "seed": 0,
+      "success": true,
+      "steps": 37,
+      "total_reward": 9.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 1,
+      "success": true,
+      "steps": 30,
+      "total_reward": 10.45,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 2,
+      "success": true,
+      "steps": 31,
+      "total_reward": 10.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 3,
+      "success": true,
+      "steps": 35,
+      "total_reward": 10.45,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 4,
+      "success": true,
+      "steps": 43,
+      "total_reward": 8.65,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 5,
+      "success": true,
+      "steps": 46,
+      "total_reward": 10.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 6,
+      "success": true,
+      "steps": 31,
+      "total_reward": 10.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 7,
+      "success": true,
+      "steps": 31,
+      "total_reward": 11.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 8,
+      "success": true,
+      "steps": 31,
+      "total_reward": 10.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 9,
+      "success": true,
+      "steps": 24,
+      "total_reward": 13.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 10,
+      "success": true,
+      "steps": 29,
+      "total_reward": 12.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 11,
+      "success": true,
+      "steps": 28,
+      "total_reward": 11.65,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 12,
+      "success": true,
+      "steps": 34,
+      "total_reward": 11.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 13,
+      "success": true,
+      "steps": 33,
+      "total_reward": 10.65,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 14,
+      "success": true,
+      "steps": 32,
+      "total_reward": 11.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 15,
+      "success": true,
+      "steps": 41,
+      "total_reward": 8.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 16,
+      "success": true,
+      "steps": 27,
+      "total_reward": 11.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 17,
+      "success": true,
+      "steps": 35,
+      "total_reward": 9.45,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 18,
+      "success": true,
+      "steps": 29,
+      "total_reward": 12.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 19,
+      "success": true,
+      "steps": 28,
+      "total_reward": 12.65,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 20,
+      "success": true,
+      "steps": 36,
+      "total_reward": 10.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 21,
+      "success": true,
+      "steps": 26,
+      "total_reward": 12.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 22,
+      "success": true,
+      "steps": 45,
+      "total_reward": 8.45,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 23,
+      "success": true,
+      "steps": 27,
+      "total_reward": 11.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 24,
+      "success": true,
+      "steps": 30,
+      "total_reward": 11.45,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 25,
+      "success": true,
+      "steps": 34,
+      "total_reward": 10.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 26,
+      "success": true,
+      "steps": 34,
+      "total_reward": 10.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 27,
+      "success": true,
+      "steps": 33,
+      "total_reward": 10.65,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 28,
+      "success": true,
+      "steps": 28,
+      "total_reward": 10.65,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 29,
+      "success": true,
+      "steps": 30,
+      "total_reward": 12.45,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 30,
+      "success": true,
+      "steps": 33,
+      "total_reward": 9.65,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 31,
+      "success": true,
+      "steps": 26,
+      "total_reward": 11.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 32,
+      "success": true,
+      "steps": 33,
+      "total_reward": 11.65,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 33,
+      "success": true,
+      "steps": 34,
+      "total_reward": 10.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 34,
+      "success": true,
+      "steps": 31,
+      "total_reward": 9.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 35,
+      "success": true,
+      "steps": 32,
+      "total_reward": 12.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 36,
+      "success": true,
+      "steps": 35,
+      "total_reward": 8.45,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 37,
+      "success": true,
+      "steps": 28,
+      "total_reward": 10.65,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 38,
+      "success": true,
+      "steps": 26,
+      "total_reward": 11.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 39,
+      "success": true,
+      "steps": 28,
+      "total_reward": 11.65,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 40,
+      "success": true,
+      "steps": 42,
+      "total_reward": 9.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 41,
+      "success": true,
+      "steps": 29,
+      "total_reward": 12.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 42,
+      "success": true,
+      "steps": 27,
+      "total_reward": 12.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 43,
+      "success": true,
+      "steps": 28,
+      "total_reward": 11.65,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 44,
+      "success": true,
+      "steps": 33,
+      "total_reward": 11.65,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 45,
+      "success": true,
+      "steps": 25,
+      "total_reward": 12.45,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 46,
+      "success": true,
+      "steps": 33,
+      "total_reward": 10.65,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 47,
+      "success": true,
+      "steps": 34,
+      "total_reward": 11.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 48,
+      "success": true,
+      "steps": 34,
+      "total_reward": 12.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 49,
+      "success": true,
+      "steps": 29,
+      "total_reward": 12.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 50,
+      "success": true,
+      "steps": 35,
+      "total_reward": 9.45,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 51,
+      "success": true,
+      "steps": 42,
+      "total_reward": 8.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 52,
+      "success": true,
+      "steps": 41,
+      "total_reward": 9.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 53,
+      "success": true,
+      "steps": 29,
+      "total_reward": 12.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 54,
+      "success": true,
+      "steps": 41,
+      "total_reward": 9.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 55,
+      "success": true,
+      "steps": 29,
+      "total_reward": 12.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 56,
+      "success": true,
+      "steps": 31,
+      "total_reward": 10.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 57,
+      "success": true,
+      "steps": 32,
+      "total_reward": 12.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 58,
+      "success": true,
+      "steps": 31,
+      "total_reward": 11.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 59,
+      "success": true,
+      "steps": 39,
+      "total_reward": 10.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 60,
+      "success": true,
+      "steps": 25,
+      "total_reward": 12.45,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 61,
+      "success": true,
+      "steps": 31,
+      "total_reward": 11.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 62,
+      "success": true,
+      "steps": 32,
+      "total_reward": 11.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 63,
+      "success": true,
+      "steps": 39,
+      "total_reward": 9.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 64,
+      "success": true,
+      "steps": 32,
+      "total_reward": 11.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 65,
+      "success": true,
+      "steps": 30,
+      "total_reward": 12.45,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 66,
+      "success": true,
+      "steps": 30,
+      "total_reward": 12.45,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 67,
+      "success": true,
+      "steps": 35,
+      "total_reward": 11.45,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 68,
+      "success": true,
+      "steps": 31,
+      "total_reward": 10.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 69,
+      "success": true,
+      "steps": 32,
+      "total_reward": 11.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 70,
+      "success": true,
+      "steps": 32,
+      "total_reward": 10.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 71,
+      "success": true,
+      "steps": 35,
+      "total_reward": 10.45,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 72,
+      "success": true,
+      "steps": 30,
+      "total_reward": 12.45,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 73,
+      "success": true,
+      "steps": 32,
+      "total_reward": 11.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 74,
+      "success": true,
+      "steps": 42,
+      "total_reward": 10.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 75,
+      "success": true,
+      "steps": 32,
+      "total_reward": 11.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 76,
+      "success": true,
+      "steps": 27,
+      "total_reward": 11.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 77,
+      "success": true,
+      "steps": 30,
+      "total_reward": 11.45,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 78,
+      "success": true,
+      "steps": 29,
+      "total_reward": 11.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 79,
+      "success": true,
+      "steps": 30,
+      "total_reward": 11.45,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 80,
+      "success": true,
+      "steps": 34,
+      "total_reward": 11.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 81,
+      "success": true,
+      "steps": 36,
+      "total_reward": 9.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 82,
+      "success": true,
+      "steps": 33,
+      "total_reward": 11.65,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 83,
+      "success": true,
+      "steps": 31,
+      "total_reward": 10.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 84,
+      "success": true,
+      "steps": 32,
+      "total_reward": 11.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 85,
+      "success": true,
+      "steps": 31,
+      "total_reward": 11.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 86,
+      "success": true,
+      "steps": 34,
+      "total_reward": 11.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 87,
+      "success": true,
+      "steps": 32,
+      "total_reward": 10.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 88,
+      "success": true,
+      "steps": 32,
+      "total_reward": 10.25,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 89,
+      "success": true,
+      "steps": 31,
+      "total_reward": 10.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 90,
+      "success": true,
+      "steps": 29,
+      "total_reward": 12.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 91,
+      "success": true,
+      "steps": 33,
+      "total_reward": 11.65,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 92,
+      "success": true,
+      "steps": 31,
+      "total_reward": 11.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 93,
+      "success": true,
+      "steps": 26,
+      "total_reward": 11.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 94,
+      "success": true,
+      "steps": 30,
+      "total_reward": 12.45,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 95,
+      "success": true,
+      "steps": 26,
+      "total_reward": 12.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 96,
+      "success": true,
+      "steps": 28,
+      "total_reward": 11.65,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 97,
+      "success": true,
+      "steps": 34,
+      "total_reward": 11.05,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 98,
+      "success": true,
+      "steps": 31,
+      "total_reward": 11.85,
+      "trajectory": []
+    },
+    {
+      "map": "decoy_goal",
+      "seed": 99,
+      "success": true,
+      "steps": 29,
+      "total_reward": 12.05,
+      "trajectory": []
+    }
+  ]
+}

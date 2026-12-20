@@ -1,0 +1,813 @@
+{
+  "episodes": 100,
+  "maps": [
+    "dead_ends"
+  ],
+  "slip_probability": 0.3,
+  "success_rate": 1.0,
+  "mean_reward": 2.17,
+  "mean_steps": 60.1,
+  "mean_steps_successful": 60.1,
+  "results": [
+    {
+      "map": "dead_ends",
+      "seed": 0,
+      "success": true,
+      "steps": 68,
+      "total_reward": -0.85,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 1,
+      "success": true,
+      "steps": 65,
+      "total_reward": 1.95,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 2,
+      "success": true,
+      "steps": 65,
+      "total_reward": -4.05,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 3,
+      "success": true,
+      "steps": 72,
+      "total_reward": -2.25,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 4,
+      "success": true,
+      "steps": 57,
+      "total_reward": 1.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 5,
+      "success": true,
+      "steps": 68,
+      "total_reward": 1.15,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 6,
+      "success": true,
+      "steps": 54,
+      "total_reward": 1.55,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 7,
+      "success": true,
+      "steps": 47,
+      "total_reward": 7.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 8,
+      "success": true,
+      "steps": 58,
+      "total_reward": 2.15,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 9,
+      "success": true,
+      "steps": 55,
+      "total_reward": 4.95,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 10,
+      "success": true,
+      "steps": 61,
+      "total_reward": 3.35,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 11,
+      "success": true,
+      "steps": 56,
+      "total_reward": 1.35,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 12,
+      "success": true,
+      "steps": 46,
+      "total_reward": 6.35,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 13,
+      "success": true,
+      "steps": 59,
+      "total_reward": 2.55,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 14,
+      "success": true,
+      "steps": 55,
+      "total_reward": 4.95,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 15,
+      "success": true,
+      "steps": 75,
+      "total_reward": -0.05,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 16,
+      "success": true,
+      "steps": 55,
+      "total_reward": 3.95,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 17,
+      "success": true,
+      "steps": 75,
+      "total_reward": -2.05,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 18,
+      "success": true,
+      "steps": 52,
+      "total_reward": 4.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 19,
+      "success": true,
+      "steps": 55,
+      "total_reward": 2.95,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 20,
+      "success": true,
+      "steps": 60,
+      "total_reward": 4.95,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 21,
+      "success": true,
+      "steps": 62,
+      "total_reward": 0.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 22,
+      "success": true,
+      "steps": 67,
+      "total_reward": 0.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 23,
+      "success": true,
+      "steps": 52,
+      "total_reward": 4.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 24,
+      "success": true,
+      "steps": 72,
+      "total_reward": -4.25,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 25,
+      "success": true,
+      "steps": 54,
+      "total_reward": 4.55,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 26,
+      "success": true,
+      "steps": 75,
+      "total_reward": -2.05,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 27,
+      "success": true,
+      "steps": 64,
+      "total_reward": -0.45,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 28,
+      "success": true,
+      "steps": 54,
+      "total_reward": 5.55,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 29,
+      "success": true,
+      "steps": 49,
+      "total_reward": 5.55,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 30,
+      "success": true,
+      "steps": 61,
+      "total_reward": 3.35,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 31,
+      "success": true,
+      "steps": 56,
+      "total_reward": 2.35,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 32,
+      "success": true,
+      "steps": 58,
+      "total_reward": 0.15,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 33,
+      "success": true,
+      "steps": 56,
+      "total_reward": 4.35,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 34,
+      "success": true,
+      "steps": 64,
+      "total_reward": 1.55,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 35,
+      "success": true,
+      "steps": 66,
+      "total_reward": -0.65,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 36,
+      "success": true,
+      "steps": 65,
+      "total_reward": -0.05,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 37,
+      "success": true,
+      "steps": 56,
+      "total_reward": 3.35,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 38,
+      "success": true,
+      "steps": 59,
+      "total_reward": 4.55,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 39,
+      "success": true,
+      "steps": 57,
+      "total_reward": 3.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 40,
+      "success": true,
+      "steps": 62,
+      "total_reward": 1.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 41,
+      "success": true,
+      "steps": 59,
+      "total_reward": 1.55,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 42,
+      "success": true,
+      "steps": 52,
+      "total_reward": 4.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 43,
+      "success": true,
+      "steps": 58,
+      "total_reward": 3.15,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 44,
+      "success": true,
+      "steps": 48,
+      "total_reward": 5.15,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 45,
+      "success": true,
+      "steps": 65,
+      "total_reward": 1.95,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 46,
+      "success": true,
+      "steps": 63,
+      "total_reward": 3.15,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 47,
+      "success": true,
+      "steps": 53,
+      "total_reward": 4.15,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 48,
+      "success": true,
+      "steps": 50,
+      "total_reward": 4.95,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 49,
+      "success": true,
+      "steps": 56,
+      "total_reward": 5.35,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 50,
+      "success": true,
+      "steps": 59,
+      "total_reward": 2.55,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 51,
+      "success": true,
+      "steps": 86,
+      "total_reward": -3.65,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 52,
+      "success": true,
+      "steps": 70,
+      "total_reward": 1.95,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 53,
+      "success": true,
+      "steps": 62,
+      "total_reward": 3.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 54,
+      "success": true,
+      "steps": 67,
+      "total_reward": 1.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 55,
+      "success": true,
+      "steps": 58,
+      "total_reward": 1.15,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 56,
+      "success": true,
+      "steps": 50,
+      "total_reward": 5.95,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 57,
+      "success": true,
+      "steps": 51,
+      "total_reward": 3.35,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 58,
+      "success": true,
+      "steps": 56,
+      "total_reward": 4.35,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 59,
+      "success": true,
+      "steps": 60,
+      "total_reward": -0.05,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 60,
+      "success": true,
+      "steps": 50,
+      "total_reward": 3.95,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 61,
+      "success": true,
+      "steps": 48,
+      "total_reward": 5.15,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 62,
+      "success": true,
+      "steps": 57,
+      "total_reward": 2.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 63,
+      "success": true,
+      "steps": 64,
+      "total_reward": 1.55,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 64,
+      "success": true,
+      "steps": 61,
+      "total_reward": 1.35,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 65,
+      "success": true,
+      "steps": 57,
+      "total_reward": 3.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 66,
+      "success": true,
+      "steps": 65,
+      "total_reward": -0.05,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 67,
+      "success": true,
+      "steps": 60,
+      "total_reward": 2.95,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 68,
+      "success": true,
+      "steps": 63,
+      "total_reward": 0.15,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 69,
+      "success": true,
+      "steps": 61,
+      "total_reward": 4.35,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 70,
+      "success": true,
+      "steps": 73,
+      "total_reward": -2.85,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 71,
+      "success": true,
+      "steps": 54,
+      "total_reward": 6.55,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 72,
+      "success": true,
+      "steps": 57,
+      "total_reward": 2.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 73,
+      "success": true,
+      "steps": 58,
+      "total_reward": 2.15,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 74,
+      "success": true,
+      "steps": 61,
+      "total_reward": 1.35,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 75,
+      "success": true,
+      "steps": 48,
+      "total_reward": 6.15,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 76,
+      "success": true,
+      "steps": 59,
+      "total_reward": 0.55,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 77,
+      "success": true,
+      "steps": 65,
+      "total_reward": -2.05,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 78,
+      "success": true,
+      "steps": 65,
+      "total_reward": 1.95,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 79,
+      "success": true,
+      "steps": 63,
+      "total_reward": 2.15,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 80,
+      "success": true,
+      "steps": 69,
+      "total_reward": 1.55,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 81,
+      "success": true,
+      "steps": 57,
+      "total_reward": 1.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 82,
+      "success": true,
+      "steps": 65,
+      "total_reward": 2.95,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 83,
+      "success": true,
+      "steps": 52,
+      "total_reward": 2.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 84,
+      "success": true,
+      "steps": 64,
+      "total_reward": 0.55,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 85,
+      "success": true,
+      "steps": 68,
+      "total_reward": 2.15,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 86,
+      "success": true,
+      "steps": 64,
+      "total_reward": -1.45,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 87,
+      "success": true,
+      "steps": 57,
+      "total_reward": 2.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 88,
+      "success": true,
+      "steps": 57,
+      "total_reward": 3.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 89,
+      "success": true,
+      "steps": 68,
+      "total_reward": -0.85,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 90,
+      "success": true,
+      "steps": 64,
+      "total_reward": -0.45,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 91,
+      "success": true,
+      "steps": 71,
+      "total_reward": -2.65,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 92,
+      "success": true,
+      "steps": 62,
+      "total_reward": -0.25,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 93,
+      "success": true,
+      "steps": 62,
+      "total_reward": 1.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 94,
+      "success": true,
+      "steps": 57,
+      "total_reward": 1.75,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 95,
+      "success": true,
+      "steps": 50,
+      "total_reward": 6.95,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 96,
+      "success": true,
+      "steps": 63,
+      "total_reward": 2.15,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 97,
+      "success": true,
+      "steps": 60,
+      "total_reward": 0.95,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 98,
+      "success": true,
+      "steps": 68,
+      "total_reward": 1.15,
+      "trajectory": []
+    },
+    {
+      "map": "dead_ends",
+      "seed": 99,
+      "success": true,
+      "steps": 53,
+      "total_reward": 3.15,
+      "trajectory": []
+    }
+  ]
+}

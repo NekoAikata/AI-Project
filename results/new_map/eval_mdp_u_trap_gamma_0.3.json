@@ -1,0 +1,814 @@
+{
+  "episodes": 100,
+  "maps": [
+    "u_trap"
+  ],
+  "slip_probability": 0.2,
+  "gamma": 0.3,
+  "success_rate": 0.05,
+  "mean_reward": -15.443,
+  "mean_steps": 96.04,
+  "mean_steps_successful": 20.8,
+  "results": [
+    {
+      "map": "u_trap",
+      "seed": 0,
+      "success": true,
+      "steps": 22,
+      "total_reward": 11.4,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 1,
+      "success": false,
+      "steps": 100,
+      "total_reward": -18.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 2,
+      "success": false,
+      "steps": 100,
+      "total_reward": -18.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 3,
+      "success": false,
+      "steps": 100,
+      "total_reward": -22.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 4,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 5,
+      "success": false,
+      "steps": 100,
+      "total_reward": -15.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 6,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 7,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 8,
+      "success": false,
+      "steps": 100,
+      "total_reward": -15.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 9,
+      "success": false,
+      "steps": 100,
+      "total_reward": -14.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 10,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 11,
+      "success": false,
+      "steps": 100,
+      "total_reward": -15.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 12,
+      "success": false,
+      "steps": 100,
+      "total_reward": -15.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 13,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 14,
+      "success": false,
+      "steps": 100,
+      "total_reward": -15.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 15,
+      "success": false,
+      "steps": 100,
+      "total_reward": -18.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 16,
+      "success": false,
+      "steps": 100,
+      "total_reward": -13.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 17,
+      "success": false,
+      "steps": 100,
+      "total_reward": -18.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 18,
+      "success": false,
+      "steps": 100,
+      "total_reward": -15.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 19,
+      "success": false,
+      "steps": 100,
+      "total_reward": -14.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 20,
+      "success": false,
+      "steps": 100,
+      "total_reward": -14.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 21,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 22,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.75,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 23,
+      "success": true,
+      "steps": 17,
+      "total_reward": 11.4,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 24,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 25,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 26,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 27,
+      "success": false,
+      "steps": 100,
+      "total_reward": -14.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 28,
+      "success": false,
+      "steps": 100,
+      "total_reward": -14.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 29,
+      "success": false,
+      "steps": 100,
+      "total_reward": -15.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 30,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 31,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.75,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 32,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 33,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 34,
+      "success": false,
+      "steps": 100,
+      "total_reward": -18.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 35,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 36,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 37,
+      "success": false,
+      "steps": 100,
+      "total_reward": -15.75,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 38,
+      "success": false,
+      "steps": 100,
+      "total_reward": -13.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 39,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 40,
+      "success": false,
+      "steps": 100,
+      "total_reward": -18.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 41,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 42,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.75,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 43,
+      "success": false,
+      "steps": 100,
+      "total_reward": -18.75,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 44,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 45,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 46,
+      "success": true,
+      "steps": 26,
+      "total_reward": 10.0,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 47,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 48,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 49,
+      "success": false,
+      "steps": 100,
+      "total_reward": -14.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 50,
+      "success": false,
+      "steps": 100,
+      "total_reward": -19.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 51,
+      "success": false,
+      "steps": 100,
+      "total_reward": -18.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 52,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 53,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 54,
+      "success": false,
+      "steps": 100,
+      "total_reward": -19.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 55,
+      "success": false,
+      "steps": 100,
+      "total_reward": -15.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 56,
+      "success": false,
+      "steps": 100,
+      "total_reward": -14.75,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 57,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 58,
+      "success": false,
+      "steps": 100,
+      "total_reward": -18.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 59,
+      "success": false,
+      "steps": 100,
+      "total_reward": -18.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 60,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 61,
+      "success": false,
+      "steps": 100,
+      "total_reward": -14.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 62,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 63,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.75,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 64,
+      "success": false,
+      "steps": 100,
+      "total_reward": -19.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 65,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 66,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 67,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 68,
+      "success": false,
+      "steps": 100,
+      "total_reward": -15.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 69,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 70,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 71,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 72,
+      "success": false,
+      "steps": 100,
+      "total_reward": -18.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 73,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 74,
+      "success": true,
+      "steps": 21,
+      "total_reward": 11.0,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 75,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 76,
+      "success": false,
+      "steps": 100,
+      "total_reward": -14.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 77,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 78,
+      "success": true,
+      "steps": 18,
+      "total_reward": 11.8,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 79,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 80,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 81,
+      "success": false,
+      "steps": 100,
+      "total_reward": -19.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 82,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.75,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 83,
+      "success": false,
+      "steps": 100,
+      "total_reward": -15.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 84,
+      "success": false,
+      "steps": 100,
+      "total_reward": -19.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 85,
+      "success": false,
+      "steps": 100,
+      "total_reward": -15.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 86,
+      "success": false,
+      "steps": 100,
+      "total_reward": -18.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 87,
+      "success": false,
+      "steps": 100,
+      "total_reward": -14.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 88,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 89,
+      "success": false,
+      "steps": 100,
+      "total_reward": -20.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 90,
+      "success": false,
+      "steps": 100,
+      "total_reward": -18.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 91,
+      "success": false,
+      "steps": 100,
+      "total_reward": -19.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 92,
+      "success": false,
+      "steps": 100,
+      "total_reward": -20.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 93,
+      "success": false,
+      "steps": 100,
+      "total_reward": -18.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 94,
+      "success": false,
+      "steps": 100,
+      "total_reward": -15.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 95,
+      "success": false,
+      "steps": 100,
+      "total_reward": -15.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 96,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.45,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 97,
+      "success": false,
+      "steps": 100,
+      "total_reward": -17.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 98,
+      "success": false,
+      "steps": 100,
+      "total_reward": -19.1,
+      "trajectory": []
+    },
+    {
+      "map": "u_trap",
+      "seed": 99,
+      "success": false,
+      "steps": 100,
+      "total_reward": -16.45,
+      "trajectory": []
+    }
+  ]
+}
